@@ -1,0 +1,615 @@
+{
+  "users": [
+    {
+      "id": "user_demo_counsel",
+      "email": "counsel@lexforge.demo",
+      "name": "Lead Compliance Architect (Demo)",
+      "role": "admin",
+      "passwordHash": "ff5e874031f6806f48ca40a9625b557d:cea6e79ce5b5c072e2f24bc0aae64d5524e01f45b63d0d92cca34d38fb2b727f44b55496bb71b454fa4d0bb507479fc656971b9c337e3d64589b558dac9409a9",
+      "createdAt": "2026-12-04T07:23:54.753Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_aegismed_demo",
+      "ownerId": "user_demo_counsel",
+      "title": "AegisMed Cross-Border AI Clinical Triage (Demo)",
+      "input": {
+        "companyName": "AegisMed Health Systems (Demonstration Case)",
+        "featureName": "Cross-Border AI Clinical Triage & Continuous Patient Telemetry Sync",
+        "featureDescription": "A clinical triage assistant that ingests real-time wearable vitals, electronic health record summaries, and diagnostic symptom transcripts from patients in the EU, India, Singapore, and California. An automated AI scoring engine predicts acuity levels, stores immutable clinical model-audit logs alongside patient identifiers for 7 years to satisfy model traceability and medical audit obligations, and syncs aggregated training cohorts nightly to a centralized US-East (Virginia) analytics warehouse for bias testing and continuous model fine-tuning.",
+        "jurisdictions": [
+          "European Union",
+          "India",
+          "United States (California / Federal)",
+          "Singapore"
+        ],
+        "industrySector": "Digital Healthcare & Clinical AI",
+        "dataTypes": [
+          "Electronic Protected Health Information (ePHI)",
+          "Continuous Biometric & Wearable Telemetry",
+          "Patient Identifiers & Contact Records",
+          "AI Triage Inference & Decision Logs"
+        ],
+        "storageLocations": [
+          "US-East (Virginia) Central Warehouse",
+          "EU-Central (Frankfurt) Edge Ingestion Cache"
+        ],
+        "transferLocations": [
+          "EU -> US-East (Virginia)",
+          "India -> US-East (Virginia)",
+          "Singapore -> US-East (Virginia)"
+        ],
+        "regulatoryFrameworks": [
+          "EU GDPR",
+          "EU AI Act",
+          "India DPDP Act 2023",
+          "US CCPA/CPRA & HIPAA",
+          "Singapore PDPA"
+        ],
+        "existingArchitecture": "Single-region PostgreSQL + S3 data lake in AWS us-east-1 with TLS 1.3 ingress, shared IAM admin role across telemetry pipelines, append-only audit log table storing raw patient IDs alongside AI prompts, and manual batch deletion scripts executed quarterly."
+      },
+      "selectedDocumentIds": [
+        "doc_eu_gdpr_demo",
+        "doc_in_dpdp_demo",
+        "doc_us_ccpa_hipaa_demo",
+        "doc_eu_ai_act_demo",
+        "doc_sg_pdpa_demo"
+      ],
+      "createdAt": "2026-12-04T07:23:54.757Z",
+      "updatedAt": "2026-12-04T07:23:54.757Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc_eu_gdpr_demo",
+      "projectId": null,
+      "documentName": "[DEMO CORPUS] EU_GDPR_2016_679_Excerpts.txt",
+      "statute": "Regulation (EU) 2016/679 (General Data Protection Regulation)",
+      "jurisdiction": "European Union",
+      "framework": "EU GDPR",
+      "fileType": "txt",
+      "fileSizeBytes": 6420,
+      "pageCount": 18,
+      "chunkCount": 6,
+      "uploadedBy": "system-demonstration",
+      "uploadedAt": "2026-01-15T09:00:00.000Z",
+      "isDemonstration": true
+    },
+    {
+      "id": "doc_in_dpdp_demo",
+      "projectId": null,
+      "documentName": "[DEMO CORPUS] India_DPDP_Act_2023_Excerpts.txt",
+      "statute": "The Digital Personal Data Protection Act, 2023 (India)",
+      "jurisdiction": "India",
+      "framework": "India DPDP Act 2023",
+      "fileType": "txt",
+      "fileSizeBytes": 4980,
+      "pageCount": 14,
+      "chunkCount": 5,
+      "uploadedBy": "system-demonstration",
+      "uploadedAt": "2026-01-15T09:00:00.000Z",
+      "isDemonstration": true
+    },
+    {
+      "id": "doc_us_ccpa_hipaa_demo",
+      "projectId": null,
+      "documentName": "[DEMO CORPUS] US_CCPA_CPRA_and_HIPAA_Excerpts.txt",
+      "statute": "California Civil Code § 1798.100 et seq. & 45 CFR Part 164 (HIPAA)",
+      "jurisdiction": "United States (California / Federal)",
+      "framework": "US CCPA/CPRA & HIPAA",
+      "fileType": "txt",
+      "fileSizeBytes": 5120,
+      "pageCount": 16,
+      "chunkCount": 5,
+      "uploadedBy": "system-demonstration",
+      "uploadedAt": "2026-01-15T09:00:00.000Z",
+      "isDemonstration": true
+    },
+    {
+      "id": "doc_eu_ai_act_demo",
+      "projectId": null,
+      "documentName": "[DEMO CORPUS] EU_AI_Act_2024_1689_Excerpts.txt",
+      "statute": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+      "jurisdiction": "European Union",
+      "framework": "EU AI Act",
+      "fileType": "txt",
+      "fileSizeBytes": 3890,
+      "pageCount": 11,
+      "chunkCount": 3,
+      "uploadedBy": "system-demonstration",
+      "uploadedAt": "2026-01-15T09:00:00.000Z",
+      "isDemonstration": true
+    },
+    {
+      "id": "doc_sg_pdpa_demo",
+      "projectId": null,
+      "documentName": "[DEMO CORPUS] Singapore_PDPA_2012_Excerpts.txt",
+      "statute": "Personal Data Protection Act 2012 (Singapore)",
+      "jurisdiction": "Singapore",
+      "framework": "Singapore PDPA",
+      "fileType": "txt",
+      "fileSizeBytes": 3250,
+      "pageCount": 9,
+      "chunkCount": 3,
+      "uploadedBy": "system-demonstration",
+      "uploadedAt": "2026-01-15T09:00:00.000Z",
+      "isDemonstration": true
+    }
+  ],
+  "chunks": [
+    {
+      "id": "chunk_gdpr_art5",
+      "documentId": "doc_eu_gdpr_demo",
+      "documentName": "[DEMO CORPUS] EU_GDPR_2016_679_Excerpts.txt",
+      "statute": "Regulation (EU) 2016/679 (General Data Protection Regulation)",
+      "jurisdiction": "European Union",
+      "framework": "EU GDPR",
+      "sectionNumber": "Article 5(1)(b), (c) & (e)",
+      "title": "Principles relating to processing of personal data",
+      "pageNumber": 3,
+      "content": "Personal data shall be collected for specified, explicit and legitimate purposes and not further processed in a manner that is incompatible with those purposes; adequate, relevant and limited to what is necessary in relation to the purposes for which they are processed (data minimisation); kept in a form which permits identification of data subjects for no longer than is necessary for the purposes for which the personal data are processed (storage limitation).",
+      "isDemonstration": true,
+      "keywords": [
+        "purpose limitation",
+        "data minimisation",
+        "storage limitation",
+        "retention",
+        "personal data"
+      ]
+    },
+    {
+      "id": "chunk_gdpr_art9",
+      "documentId": "doc_eu_gdpr_demo",
+      "documentName": "[DEMO CORPUS] EU_GDPR_2016_679_Excerpts.txt",
+      "statute": "Regulation (EU) 2016/679 (General Data Protection Regulation)",
+      "jurisdiction": "European Union",
+      "framework": "EU GDPR",
+      "sectionNumber": "Article 9(1) & 9(2)(a), (h)",
+      "title": "Processing of special categories of personal data",
+      "pageNumber": 6,
+      "content": "Processing of personal data revealing racial or ethnic origin, political opinions, religious or philosophical beliefs, or trade union membership, and the processing of genetic data, biometric data for the purpose of uniquely identifying a natural person, data concerning health or data concerning a natural person sex life or sexual orientation shall be prohibited unless the data subject has given explicit consent or processing is necessary for preventive or occupational medicine or medical diagnosis.",
+      "isDemonstration": true,
+      "keywords": [
+        "special category",
+        "health data",
+        "biometric",
+        "genetic",
+        "explicit consent",
+        "medical diagnosis"
+      ]
+    },
+    {
+      "id": "chunk_gdpr_art17",
+      "documentId": "doc_eu_gdpr_demo",
+      "documentName": "[DEMO CORPUS] EU_GDPR_2016_679_Excerpts.txt",
+      "statute": "Regulation (EU) 2016/679 (General Data Protection Regulation)",
+      "jurisdiction": "European Union",
+      "framework": "EU GDPR",
+      "sectionNumber": "Article 17(1)",
+      "title": "Right to erasure (right to be forgotten)",
+      "pageNumber": 9,
+      "content": "The data subject shall have the right to obtain from the controller the erasure of personal data concerning him or her without undue delay and the controller shall have the obligation to erase personal data without undue delay where the personal data are no longer necessary in relation to the purposes for which they were collected or the data subject withdraws consent on which the processing is based.",
+      "isDemonstration": true,
+      "keywords": [
+        "erasure",
+        "right to be forgotten",
+        "delete",
+        "withdraws consent",
+        "without undue delay"
+      ]
+    },
+    {
+      "id": "chunk_gdpr_art32",
+      "documentId": "doc_eu_gdpr_demo",
+      "documentName": "[DEMO CORPUS] EU_GDPR_2016_679_Excerpts.txt",
+      "statute": "Regulation (EU) 2016/679 (General Data Protection Regulation)",
+      "jurisdiction": "European Union",
+      "framework": "EU GDPR",
+      "sectionNumber": "Article 32(1)",
+      "title": "Security of processing",
+      "pageNumber": 12,
+      "content": "Taking into account the state of the art, the costs of implementation and the nature, scope, context and purposes of processing, the controller and the processor shall implement appropriate technical and organisational measures to ensure a level of security appropriate to the risk, including the pseudonymisation and encryption of personal data and the ability to ensure ongoing confidentiality, integrity, availability and resilience.",
+      "isDemonstration": true,
+      "keywords": [
+        "security",
+        "encryption",
+        "pseudonymisation",
+        "confidentiality",
+        "integrity",
+        "resilience"
+      ]
+    },
+    {
+      "id": "chunk_gdpr_art33",
+      "documentId": "doc_eu_gdpr_demo",
+      "documentName": "[DEMO CORPUS] EU_GDPR_2016_679_Excerpts.txt",
+      "statute": "Regulation (EU) 2016/679 (General Data Protection Regulation)",
+      "jurisdiction": "European Union",
+      "framework": "EU GDPR",
+      "sectionNumber": "Article 33(1)",
+      "title": "Notification of a personal data breach to the supervisory authority",
+      "pageNumber": 13,
+      "content": "In the case of a personal data breach, the controller shall without undue delay and, where feasible, not later than 72 hours after having become aware of it, notify the personal data breach to the supervisory authority competent in accordance with Article 55, unless the personal data breach is unlikely to result in a risk to the rights and freedoms of natural persons.",
+      "isDemonstration": true,
+      "keywords": [
+        "breach notification",
+        "72 hours",
+        "supervisory authority",
+        "personal data breach"
+      ]
+    },
+    {
+      "id": "chunk_gdpr_art44_46",
+      "documentId": "doc_eu_gdpr_demo",
+      "documentName": "[DEMO CORPUS] EU_GDPR_2016_679_Excerpts.txt",
+      "statute": "Regulation (EU) 2016/679 (General Data Protection Regulation)",
+      "jurisdiction": "European Union",
+      "framework": "EU GDPR",
+      "sectionNumber": "Article 44 & Article 46(1)-(2)",
+      "title": "General principle for transfers & transfers subject to appropriate safeguards",
+      "pageNumber": 16,
+      "content": "Any transfer of personal data which are undergoing processing or are intended for processing after transfer to a third country or to an international organisation shall take place only if the controller and processor comply with the conditions laid down in Chapter V. In the absence of an adequacy decision, a controller or processor may transfer personal data to a third country only if the controller or processor has provided appropriate safeguards, such as standard data protection clauses adopted by the Commission.",
+      "isDemonstration": true,
+      "keywords": [
+        "cross-border",
+        "transfer",
+        "third country",
+        "adequacy decision",
+        "standard contractual clauses",
+        "SCC"
+      ]
+    },
+    {
+      "id": "chunk_dpdp_sec6",
+      "documentId": "doc_in_dpdp_demo",
+      "documentName": "[DEMO CORPUS] India_DPDP_Act_2023_Excerpts.txt",
+      "statute": "The Digital Personal Data Protection Act, 2023 (India)",
+      "jurisdiction": "India",
+      "framework": "India DPDP Act 2023",
+      "sectionNumber": "Section 6(1) & 6(4)",
+      "title": "Consent and withdrawal of consent",
+      "pageNumber": 4,
+      "content": "The consent given by the Data Principal shall be free, specific, informed, unconditional and unambiguous with a clear affirmative action, and shall signify an agreement to the processing of her personal data for the specified purpose and be limited to such personal data as is necessary for such specified purpose. Where consent is the basis of processing, the Data Principal shall have the right to withdraw her consent at any time with ease comparable to the ease with which such consent was given.",
+      "isDemonstration": true,
+      "keywords": [
+        "consent",
+        "affirmative action",
+        "withdraw consent",
+        "Data Principal",
+        "specified purpose"
+      ]
+    },
+    {
+      "id": "chunk_dpdp_sec8_6",
+      "documentId": "doc_in_dpdp_demo",
+      "documentName": "[DEMO CORPUS] India_DPDP_Act_2023_Excerpts.txt",
+      "statute": "The Digital Personal Data Protection Act, 2023 (India)",
+      "jurisdiction": "India",
+      "framework": "India DPDP Act 2023",
+      "sectionNumber": "Section 8(5) & 8(6)",
+      "title": "Security safeguards and personal data breach intimation",
+      "pageNumber": 7,
+      "content": "A Data Fiduciary shall protect personal data in its possession or under its control by taking reasonable security safeguards to prevent personal data breach. In the event of a personal data breach, the Data Fiduciary shall give the Board and each affected Data Principal, intimation of such breach in such form and manner as may be prescribed.",
+      "isDemonstration": true,
+      "keywords": [
+        "Data Fiduciary",
+        "security safeguards",
+        "breach",
+        "Board",
+        "Data Principal",
+        "intimation"
+      ]
+    },
+    {
+      "id": "chunk_dpdp_sec8_7",
+      "documentId": "doc_in_dpdp_demo",
+      "documentName": "[DEMO CORPUS] India_DPDP_Act_2023_Excerpts.txt",
+      "statute": "The Digital Personal Data Protection Act, 2023 (India)",
+      "jurisdiction": "India",
+      "framework": "India DPDP Act 2023",
+      "sectionNumber": "Section 8(7)",
+      "title": "Mandatory erasure upon withdrawal or purpose fulfillment",
+      "pageNumber": 8,
+      "content": "A Data Fiduciary shall, unless retention is necessary for compliance with any law for the time being in force, erase personal data upon the Data Principal withdrawing her consent or as soon as it is reasonable to assume that the specified purpose is no longer being served, whichever is earlier, and cause its Data Processors to erase any personal data made available by the Data Fiduciary.",
+      "isDemonstration": true,
+      "keywords": [
+        "erase",
+        "retention",
+        "withdrawing consent",
+        "Data Processor",
+        "erasure"
+      ]
+    },
+    {
+      "id": "chunk_dpdp_sec12",
+      "documentId": "doc_in_dpdp_demo",
+      "documentName": "[DEMO CORPUS] India_DPDP_Act_2023_Excerpts.txt",
+      "statute": "The Digital Personal Data Protection Act, 2023 (India)",
+      "jurisdiction": "India",
+      "framework": "India DPDP Act 2023",
+      "sectionNumber": "Section 12(1) & 12(3)",
+      "title": "Right of correction and erasure of personal data",
+      "pageNumber": 10,
+      "content": "A Data Principal shall have the right to correction, completion, updating and erasure of her personal data for the processing of which she has previously given consent, in accordance with any requirement or procedure under any law for the time being in force. Upon receiving a request for erasure, a Data Fiduciary shall erase her personal data unless retention of the same is necessary for the specified purpose or for compliance with any law for the time being in force.",
+      "isDemonstration": true,
+      "keywords": [
+        "correction",
+        "erasure",
+        "Data Principal",
+        "right to erasure"
+      ]
+    },
+    {
+      "id": "chunk_dpdp_sec16",
+      "documentId": "doc_in_dpdp_demo",
+      "documentName": "[DEMO CORPUS] India_DPDP_Act_2023_Excerpts.txt",
+      "statute": "The Digital Personal Data Protection Act, 2023 (India)",
+      "jurisdiction": "India",
+      "framework": "India DPDP Act 2023",
+      "sectionNumber": "Section 16(1) & 16(2)",
+      "title": "Processing of personal data outside India",
+      "pageNumber": 12,
+      "content": "The Central Government may, by notification, restrict the transfer of personal data by a Data Fiduciary for processing to such country or territory outside India as may be so notified. Nothing contained in this section shall restrict the applicability of any law for the time being in force in India that provides for a higher degree of protection for or restriction on transfer of personal data by a Data Fiduciary outside India.",
+      "isDemonstration": true,
+      "keywords": [
+        "cross-border",
+        "outside India",
+        "restricted country",
+        "localization",
+        "higher degree of protection"
+      ]
+    },
+    {
+      "id": "chunk_ccpa_1798_105",
+      "documentId": "doc_us_ccpa_hipaa_demo",
+      "documentName": "[DEMO CORPUS] US_CCPA_CPRA_and_HIPAA_Excerpts.txt",
+      "statute": "California Civil Code § 1798.100 et seq. (CCPA/CPRA)",
+      "jurisdiction": "United States (California)",
+      "framework": "US CCPA/CPRA",
+      "sectionNumber": "Cal. Civ. Code § 1798.105(a) & (c)",
+      "title": "Consumer Right to Delete Personal Information",
+      "pageNumber": 3,
+      "content": "A consumer shall have the right to request that a business delete any personal information about the consumer which the business has collected from the consumer. A business that receives a verifiable consumer request from a consumer to delete the consumer personal information shall delete the consumer personal information from its records, notify any service providers or contractors to delete the consumer personal information from their records, and notify all third parties to whom the business has sold or shared such personal information.",
+      "isDemonstration": true,
+      "keywords": [
+        "right to delete",
+        "CCPA",
+        "service providers",
+        "verifiable consumer request",
+        "erasure"
+      ]
+    },
+    {
+      "id": "chunk_ccpa_1798_121",
+      "documentId": "doc_us_ccpa_hipaa_demo",
+      "documentName": "[DEMO CORPUS] US_CCPA_CPRA_and_HIPAA_Excerpts.txt",
+      "statute": "California Civil Code § 1798.100 et seq. (CCPA/CPRA)",
+      "jurisdiction": "United States (California)",
+      "framework": "US CCPA/CPRA",
+      "sectionNumber": "Cal. Civ. Code § 1798.121(a)",
+      "title": "Right to Limit Use and Disclosure of Sensitive Personal Information",
+      "pageNumber": 6,
+      "content": "A consumer shall have the right, at any time, to direct a business that collects sensitive personal information about the consumer to limit its use of the consumer sensitive personal information to that use which is necessary to perform the services or provide the goods reasonably expected by an average consumer who requests those goods or services.",
+      "isDemonstration": true,
+      "keywords": [
+        "sensitive personal information",
+        "limit use",
+        "CPRA",
+        "health",
+        "biometric"
+      ]
+    },
+    {
+      "id": "chunk_hipaa_164_312",
+      "documentId": "doc_us_ccpa_hipaa_demo",
+      "documentName": "[DEMO CORPUS] US_CCPA_CPRA_and_HIPAA_Excerpts.txt",
+      "statute": "45 CFR Part 164 (HIPAA Security Rule)",
+      "jurisdiction": "United States (Federal)",
+      "framework": "US HIPAA",
+      "sectionNumber": "45 CFR § 164.312(a)(1), (b), (e)(1)",
+      "title": "Technical Safeguards: Access Control, Audit Controls, Transmission Security",
+      "pageNumber": 9,
+      "content": "A covered entity or business associate must implement technical policies and procedures for electronic information systems that maintain electronic protected health information to allow access only to those persons or software programs that have been granted access rights; implement hardware, software, and procedural mechanisms that record and examine activity in information systems that contain or use electronic protected health information; and implement technical security measures to guard against unauthorized access to electronic protected health information that is being transmitted over an electronic communications network.",
+      "isDemonstration": true,
+      "keywords": [
+        "HIPAA",
+        "ePHI",
+        "access control",
+        "audit controls",
+        "transmission security",
+        "encryption"
+      ]
+    },
+    {
+      "id": "chunk_hipaa_164_530",
+      "documentId": "doc_us_ccpa_hipaa_demo",
+      "documentName": "[DEMO CORPUS] US_CCPA_CPRA_and_HIPAA_Excerpts.txt",
+      "statute": "45 CFR Part 164 (HIPAA Privacy & Administrative Rule)",
+      "jurisdiction": "United States (Federal)",
+      "framework": "US HIPAA",
+      "sectionNumber": "45 CFR § 164.530(j)(2)",
+      "title": "Documentation Retention Requirement (6 Years)",
+      "pageNumber": 12,
+      "content": "A covered entity must retain the documentation required by paragraph (j)(1) of this section (policies, procedures, communications, and audit/disclosure records) for six years from the date of its creation or the date when it last was in effect, whichever is later.",
+      "isDemonstration": true,
+      "keywords": [
+        "retention",
+        "six years",
+        "6 years",
+        "HIPAA",
+        "audit records",
+        "documentation"
+      ]
+    },
+    {
+      "id": "chunk_hipaa_164_404",
+      "documentId": "doc_us_ccpa_hipaa_demo",
+      "documentName": "[DEMO CORPUS] US_CCPA_CPRA_and_HIPAA_Excerpts.txt",
+      "statute": "45 CFR Part 164 (HIPAA Breach Notification Rule)",
+      "jurisdiction": "United States (Federal)",
+      "framework": "US HIPAA",
+      "sectionNumber": "45 CFR § 164.404(b)",
+      "title": "Timeliness of Breach Notification to Individuals",
+      "pageNumber": 14,
+      "content": "A covered entity shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+      "isDemonstration": true,
+      "keywords": [
+        "breach notification",
+        "60 calendar days",
+        "HIPAA",
+        "discovery of a breach"
+      ]
+    },
+    {
+      "id": "chunk_ai_act_art10",
+      "documentId": "doc_eu_ai_act_demo",
+      "documentName": "[DEMO CORPUS] EU_AI_Act_2024_1689_Excerpts.txt",
+      "statute": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+      "jurisdiction": "European Union",
+      "framework": "EU AI Act",
+      "sectionNumber": "Article 10(2) & 10(5)",
+      "title": "Data and data governance for high-risk AI systems",
+      "pageNumber": 4,
+      "content": "Training, validation and testing data sets shall be subject to data governance and management practices appropriate for the intended purpose of the high-risk AI system, including examination in view of possible biases that are likely to affect the health and safety of persons. To the extent that it is strictly necessary for the purpose of ensuring bias detection and correction in relation to high-risk AI systems, providers of such systems may exceptionally process special categories of personal data subject to appropriate safeguards.",
+      "isDemonstration": true,
+      "keywords": [
+        "high-risk AI",
+        "data governance",
+        "bias detection",
+        "training data",
+        "special categories"
+      ]
+    },
+    {
+      "id": "chunk_ai_act_art12",
+      "documentId": "doc_eu_ai_act_demo",
+      "documentName": "[DEMO CORPUS] EU_AI_Act_2024_1689_Excerpts.txt",
+      "statute": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+      "jurisdiction": "European Union",
+      "framework": "EU AI Act",
+      "sectionNumber": "Article 12(1)-(2)",
+      "title": "Record-keeping and automatic logging",
+      "pageNumber": 6,
+      "content": "High-risk AI systems shall technically allow for the automatic recording of events (logs) over the lifetime of the system. Logging capabilities shall ensure a level of traceability of the functioning of a high-risk AI system throughout its lifecycle that is appropriate to the intended purpose of the system.",
+      "isDemonstration": true,
+      "keywords": [
+        "logging",
+        "record-keeping",
+        "traceability",
+        "lifetime of the system",
+        "audit logs"
+      ]
+    },
+    {
+      "id": "chunk_ai_act_art14",
+      "documentId": "doc_eu_ai_act_demo",
+      "documentName": "[DEMO CORPUS] EU_AI_Act_2024_1689_Excerpts.txt",
+      "statute": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+      "jurisdiction": "European Union",
+      "framework": "EU AI Act",
+      "sectionNumber": "Article 14(1) & 14(4)",
+      "title": "Human oversight",
+      "pageNumber": 8,
+      "content": "High-risk AI systems shall be designed and developed in such a way, including with appropriate human-machine interface tools, that they can be effectively overseen by natural persons during the period in which they are in use. Human oversight shall aim to prevent or minimise the risks to health, safety or fundamental rights.",
+      "isDemonstration": true,
+      "keywords": [
+        "human oversight",
+        "high-risk AI",
+        "health",
+        "safety",
+        "override"
+      ]
+    },
+    {
+      "id": "chunk_sg_pdpa_sec24",
+      "documentId": "doc_sg_pdpa_demo",
+      "documentName": "[DEMO CORPUS] Singapore_PDPA_2012_Excerpts.txt",
+      "statute": "Personal Data Protection Act 2012 (Singapore)",
+      "jurisdiction": "Singapore",
+      "framework": "Singapore PDPA",
+      "sectionNumber": "Section 24",
+      "title": "Protection of personal data",
+      "pageNumber": 3,
+      "content": "An organisation shall protect personal data in its possession or under its control by making reasonable security arrangements to prevent unauthorised access, collection, use, disclosure, copying, modification, disposal or similar risks, and the loss of any storage medium or device on which personal data is stored.",
+      "isDemonstration": true,
+      "keywords": [
+        "security arrangements",
+        "Singapore PDPA",
+        "unauthorised access",
+        "protection"
+      ]
+    },
+    {
+      "id": "chunk_sg_pdpa_sec26",
+      "documentId": "doc_sg_pdpa_demo",
+      "documentName": "[DEMO CORPUS] Singapore_PDPA_2012_Excerpts.txt",
+      "statute": "Personal Data Protection Act 2012 (Singapore)",
+      "jurisdiction": "Singapore",
+      "framework": "Singapore PDPA",
+      "sectionNumber": "Section 26(1)",
+      "title": "Transfer of personal data outside Singapore",
+      "pageNumber": 5,
+      "content": "An organisation must not transfer any personal data to a country or territory outside Singapore except in accordance with requirements prescribed under this Act to ensure that organisations provide a standard of protection to personal data so transferred that is comparable to the protection under this Act.",
+      "isDemonstration": true,
+      "keywords": [
+        "transfer outside Singapore",
+        "comparable protection",
+        "cross-border"
+      ]
+    },
+    {
+      "id": "chunk_sg_pdpa_sec26d",
+      "documentId": "doc_sg_pdpa_demo",
+      "documentName": "[DEMO CORPUS] Singapore_PDPA_2012_Excerpts.txt",
+      "statute": "Personal Data Protection Act 2012 (Singapore)",
+      "jurisdiction": "Singapore",
+      "framework": "Singapore PDPA",
+      "sectionNumber": "Section 26D(1)-(2)",
+      "title": "Duty to notify Commission and affected individuals of data breach",
+      "pageNumber": 7,
+      "content": "Where a data breach is a notifiable data breach, the organisation must notify the Personal Data Protection Commission as soon as is practicable, but in any case no later than 3 calendar days after the day the organisation makes an assessment that the breach is a notifiable data breach.",
+      "isDemonstration": true,
+      "keywords": [
+        "data breach",
+        "3 calendar days",
+        "PDPC",
+        "notify"
+      ]
+    }
+  ],
+  "analyses": [],
+  "simulations": [],
+  "auditLogs": [
+    {
+      "userId": "user_demo_counsel",
+      "userEmail": "counsel@lexforge.demo",
+      "action": "RUN_VERIFICATION_SUITE",
+      "resourceType": "TESTS",
+      "resourceId": "suite_1796369042996",
+      "details": "Executed automated verification suite: 10/10 tests passed.",
+      "id": "audit_1c56304b-9",
+      "createdAt": "2026-12-04T07:24:02.996Z"
+    },
+    {
+      "userId": "user_demo_counsel",
+      "userEmail": "counsel@lexforge.demo",
+      "action": "DEMO_WORKSPACE_LOGIN",
+      "resourceType": "AUTH",
+      "resourceId": "user_demo_counsel",
+      "details": "Signed into demonstration counsel workspace.",
+      "id": "audit_ac11c2ef-b",
+      "createdAt": "2026-12-04T07:24:02.952Z"
+    },
+    {
+      "id": "audit_init_001",
+      "userId": "user_demo_counsel",
+      "userEmail": "counsel@lexforge.demo",
+      "action": "SEED_DEMONSTRATION_CORPUS",
+      "resourceType": "CORPUS",
+      "resourceId": "demo-corpus-bundle",
+      "details": "Initialized 5 demonstration statutory corpus documents (22 indexed sections) and sample project.",
+      "createdAt": "2026-12-04T07:23:54.757Z"
+    }
+  ]
+}

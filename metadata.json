@@ -1,0 +1,6 @@
+{
+  "name": "LexForge – Cross-Jurisdictional Regulatory Intelligence Platform",
+  "description": "Multi-agent legal engineering platform for cross-jurisdictional regulatory analysis, conflict detection, zero-hallucination statutory verification, and compliant system architecture synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
